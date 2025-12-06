@@ -1,0 +1,29 @@
+matrix:
+  - name: Markdown
+    sources:
+      - '**/*.md'
+    aspell:
+      lang: en
+      d: en_US
+    dictionary:
+      wordlists:
+        - wordlist.txt
+      output: build/dictionary.dic
+    pipeline:
+      - pyspelling.filters.markdown:
+      - pyspelling.filters.url:
+    default_encoding: utf-8
+  - name: Python
+    sources:
+      - '**/*.py'
+    aspell:
+      lang: en
+      d: en_US
+    dictionary:
+      wordlists:
+        - wordlist.txt
+      output: build/dictionary.dic
+    pipeline:
+      - pyspelling.filters.python:
+      - pyspelling.filters.url:
+    default_encoding: utf-8
