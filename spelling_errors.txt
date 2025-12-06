@@ -1,0 +1,164 @@
+Misspelled words:
+<url-free> CONTRIBUTING.md
+--------------------------------------------------------------------------------
+Kithara's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/getting_started/Use_Vertex_AI_Tensorboard.md
+--------------------------------------------------------------------------------
+MaxText's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/getting_started/Run_MaxText_via_multihost_job.md
+--------------------------------------------------------------------------------
+CQR's
+TPU's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> spelling_errors.md
+--------------------------------------------------------------------------------
+ActiveRequest's
+CQR's
+DeepSeek's
+FlaxLayer's
+HuggingFace's
+JAX's
+Kithara's
+LLaMA's
+MaxText's
+TPU's
+aot
+config's
+dtypes
+entrypoints
+f'Return
+gqa's
+linears
+lǔ
+multifuture
+pb
+postprocess
+prefix'd
+quantizations
+shmap
+tokenizer's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/dataset/text_completion.py(177): TextCompletionDataset.to_packed_dataset()
+--------------------------------------------------------------------------------
+tokenizer's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/kerashub/keras_hub_model.py(226): KerasHubModel
+--------------------------------------------------------------------------------
+HuggingFace's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/ckpt_compatibility/param_mapping.py(527): LLAMA31_MAXTEXT_TO_HF_PARAM_HOOK_FN(), adjust_rope(), from_hf()
+--------------------------------------------------------------------------------
+MaxText's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/ckpt_compatibility/param_mapping.py(534): LLAMA31_MAXTEXT_TO_HF_PARAM_HOOK_FN(), adjust_rope(), to_hf()
+--------------------------------------------------------------------------------
+MaxText's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/inference_microbenchmark_sweep.py(36): main()
+--------------------------------------------------------------------------------
+config's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/generate_param_only_checkpoint.py(154): generate_decode_checkpoint()
+--------------------------------------------------------------------------------
+config's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/generate_param_only_checkpoint.py(136): _generate_lora_decode_checkpoints()
+--------------------------------------------------------------------------------
+config's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/generate_param_only_checkpoint.py(189)
+--------------------------------------------------------------------------------
+config's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/train_tokenizer.py(91)
+--------------------------------------------------------------------------------
+prefix'd
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/layers/attentions.py(345): gpu_ragged_attention()
+--------------------------------------------------------------------------------
+gqa's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/layers/embeddings.py(246): __call__()
+--------------------------------------------------------------------------------
+LLaMA's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/MaxText/layers/linears.py(377): deepseek_scale_weights()
+--------------------------------------------------------------------------------
+DeepSeek's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/maxtext/benchmarks/maxtext_xpk_runner.py(853)
+--------------------------------------------------------------------------------
+f'Return
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/JetStream/jetstream/core/orchestrator.py(341)
+--------------------------------------------------------------------------------
+ActiveRequest's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/JetStream/jetstream/tests/core/test_orchestrator.py(15):
+--------------------------------------------------------------------------------
+lǔ
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/conversion_utils.py(46): MaxTextLayer._create_variables()
+--------------------------------------------------------------------------------
+FlaxLayer's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/conversion_utils.py(271): MaxTextConversionMixin
+--------------------------------------------------------------------------------
+MaxText's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/model/maxtext/conversion_utils.py(72): MaxTextLayer._create_variables(), create_variable()
+--------------------------------------------------------------------------------
+JAX's
+--------------------------------------------------------------------------------
+
+Misspelled words:
+<url-free> kithara/callbacks/profiler.py(25): Profiler
+--------------------------------------------------------------------------------
+JAX's
+--------------------------------------------------------------------------------
+
+!!!Spelling check failed!!!
